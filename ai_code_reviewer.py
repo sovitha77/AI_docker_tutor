@@ -7,7 +7,7 @@ import os
 load_dotenv(verbose=True)
 #read api key
 api_key = os.getenv("API_KEY")
-#create openai client
+#create genai client
 client = genai.Client(api_key= api_key)
 
 code = input("paste code here ")
